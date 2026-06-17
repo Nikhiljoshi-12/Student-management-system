@@ -1,0 +1,38 @@
+{
+    "students": [
+        {
+            "name": "nikhil",
+            "age": 22,
+            "Email": "nikhil@gmail.com",
+            "Roll_no": 1,
+            "grades": {
+                "maths": 92.0
+            }
+        },
+        {
+            "name": "mohit",
+            "age": 23,
+            "Email": "mohit@gmail.com",
+            "Roll_no": 2,
+            "grades": {
+                "computer": 95.0
+            }
+        }
+    ],
+    "teachers": [
+        {
+            "name": "bhashkar",
+            "age": 25,
+            "Email": "bhanu@gmail.com",
+            "subject": "math",
+            "emp_id": 101
+        },
+        {
+            "name": "anjana",
+            "age": 25,
+            "Email": "anju@gmail.com",
+            "subject": "science",
+            "emp_id": 102
+        }
+    ]
+}
